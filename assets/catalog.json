@@ -1,0 +1,8 @@
+[
+  {"id":"ridge","category":"过夜","name":"岚脊双人帐","description":"双层穹顶与前厅，给两个人留一个干燥的夜晚。","price":32900,"image":"ridge.svg","tone":"#dce1c8","variants":[{"id":"ridge-moss","label":"苔绿","stock":4},{"id":"ridge-sand","label":"岩沙","stock":0}]},
+  {"id":"drift","category":"营地家具","name":"浮岛折叠椅","description":"低重心坐姿，退到营火之外也舒服。","price":18900,"image":"drift.svg","tone":"#e7d8b9","variants":[{"id":"drift-sand","label":"岩沙","stock":3},{"id":"drift-moss","label":"苔绿","stock":5}]},
+  {"id":"ember","category":"照明餐厨","name":"余烬营地灯","description":"暖光玻璃罩，照亮晚饭也照亮帐门。","price":12900,"image":"ember.svg","tone":"#ecdeb8","variants":[{"id":"ember-amber","label":"蜂蜡","stock":5},{"id":"ember-moss","label":"苔绿","stock":2}]},
+  {"id":"tide","category":"过夜","name":"潮汐睡袋","description":"宽松的信封形睡袋，可以完全展开。","price":25900,"image":"tide.svg","tone":"#e9cfc0","variants":[{"id":"tide-clay","label":"赤陶","stock":2},{"id":"tide-moss","label":"苔绿","stock":4}]},
+  {"id":"mesa","category":"营地家具","name":"台地折叠桌","description":"小队使用的卷面桌，留出双炉的位置。","price":27900,"image":"mesa.svg","tone":"#e2d7c3","variants":[{"id":"mesa-sand","label":"岩沙","stock":3},{"id":"mesa-clay","label":"赤陶","stock":0}]},
+  {"id":"flint","category":"照明餐厨","name":"燧石随行壶","description":"一壶两杯，适合清晨的第一轮热茶。","price":12900,"image":"flint.svg","tone":"#e9d2bf","variants":[{"id":"flint-clay","label":"赤陶","stock":6},{"id":"flint-sand","label":"岩沙","stock":2}]}
+]
